@@ -1,4 +1,4 @@
-vim.keymap.set("n", "-", "<cmd>NERDTreeToggle<CR>", { desc = "Toggle NERDTree" })
+vim.keymap.set("n", "-", "<cmd>Oil<CR>", { desc = "Open oil in file dir" })
 vim.keymap.set("n", "<leader>w", "<cmd>write<CR>", { desc = "Save file" })
 vim.keymap.set("n", "<leader>q", "<cmd>quit<CR>", { desc = "Quit window" })
 vim.keymap.set("n", "<leader>qq", "<cmd>qa<CR>", { desc = "Quit all" })

@@ -1,0 +1,1 @@
+- remove nerdtree, default file explorer is fine
